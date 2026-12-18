@@ -161,9 +161,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Команда rest | | |
-| 2. Команда monsters | | |
-| 3. Команда sell N | | |
+| 1. Команда rest | `Actions.cs`, `Game.cs`, `Commands.cs` | `Actions.Rest`, обработка `"rest"` в `Game.Execute`, подсказка в `Commands.Help` |
+| 2. Команда monsters | `Renderer.cs`, `Game.cs`, `Commands.cs` | `Renderer.MonstersText`, обработка `"monsters"` в `Game.Execute`, подсказка в `Commands.Help` |
+| 3. Команда sell N | `Shop.cs`, `Actions.cs`, `Game.cs`, `Commands.cs` | `Shop.Sell`, `Actions.Sell`, обработка `"sell"` в `Game.Execute`, подсказка в `Commands.Help` |
 
 ## Как выполнить
 

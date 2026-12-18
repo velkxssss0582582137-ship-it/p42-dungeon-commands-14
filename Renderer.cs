@@ -87,4 +87,26 @@ public static class Renderer
 
         return text;
     }
+
+    // Список живых монстров (команда monsters).
+    public static string MonstersText(Monster[] monsters)
+    {
+        string text = "";
+
+        for (int i = 0; i < monsters.Length; i++)
+        {
+            Monster monster = monsters[i];
+            if (!monster.IsAlive)
+                continue;
+
+            if (text != "")
+                text += "; ";
+            text += monster.Name + " (" + monster.X + ", " + monster.Y + ") " + monster.Health + " HP";
+        }
+
+        if (text == "")
+            return "Монстров не осталось.";
+
+        return "Монстры: " + text + ".";
+    }
 }
